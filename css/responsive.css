@@ -1,0 +1,696 @@
+@media (max-width: 1400px) {}
+
+@media (max-width: 1200px) {
+    .site-nav-wrapper .nav-link {
+        font-size: 12px;
+    }
+
+    .home-heading {
+        font-size: 35px;
+    }
+
+    .home-inner p {
+        font-size: 19px;
+    }
+
+    .home-btn-section a {
+        width: 250px;
+        padding: 15px 0;
+        font-size: 14px;
+    }
+
+    .home-btn-section a:nth-child(2) {
+        padding: 13px 0;
+    }
+
+    .del-item-title-card h1 {
+        font-size: 30px;
+        margin-top: 20%;
+    }
+
+    .contact-box {
+        width: 900px;
+    }
+}
+
+@media (max-width: 992px) {
+    .site-nav-collapse {
+        background-color: #232323;
+        color: #FFD53D;
+    }
+
+    .site-nav-collapse .nav-link {
+        color: #FFD53D;
+
+    }
+
+    .contact-box {
+        width: 90%;
+    }
+
+    .coverage-map-wrapper .map-text {
+        padding: 10px 18px;
+        font-size: 20px;
+    }
+
+    .counter-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .counter-icon img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .counter-box .title {
+        font-size: 18px;
+    }
+
+    .counter-box .counter {
+        font-size: 23px;
+    }
+
+    .service-card-front img {
+        width: 70px;
+    }
+
+    .service-card-front h3 {
+        font-size: 24px;
+    }
+
+    .service-card-infosec h3 {
+        font-size: 24px;
+        padding-bottom: 10px;
+    }
+
+    .service-card-infosec p {
+        font-size: 14px;
+        padding-bottom: 10px;
+    }
+
+    .service-desc-wrapper h3 {
+        font-size: 26px;
+        padding-bottom: 10px;
+    }
+
+    .service-desc-wrapper img {
+        width: 40px;
+        height: 40px;
+        margin-right: 15px;
+    }
+
+    .service-desc-wrapper .service-text .heading {
+        font-size: 19px;
+    }
+
+    .review-left-side-text h1 {
+        font-size: 30px;
+    }
+
+    .review-left-side-text a.first-btn {
+        font-size: 13px;
+    }
+
+    .review-left-side-text a.second-btn {
+        font-size: 13px;
+    }
+
+    .Star-outer span {
+        font-size: 45px;
+    }
+
+    .review-rating h1 span {
+        font-size: 65px;
+    }
+
+    .review-rating {
+        height: 200px;
+        width: 200px;
+        border: 12px solid #FFD53D;
+    }
+
+    .comment-card p {
+        font-size: 14px;
+    }
+
+    .comment-section a {
+        font-size: 13px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    /*----About-----*/
+    .about-timeline-box {
+        display: flex;
+        padding: 20px;
+    }
+
+    .about-timeline-img {
+        margin-right: 20px;
+        width: 70px;
+        height: 70px;
+    }
+
+    .about-timeline-img img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .about-timeline-section h3 {
+        margin-top: 0px;
+        text-align: left;
+    }
+
+    .about-timeline-section p {
+        text-align: left;
+    }
+
+    .about-before-timel-dot {
+        top: -10px;
+        left: 48px;
+        width: 12px;
+        height: 12px;
+    }
+
+    .about-after-timel-dot {
+        width: 12px;
+        height: 12px;
+        top: 100px;
+        right: unset;
+        left: 48px;
+    }
+
+    /*------------How It Make------------*/
+    .work-timeline-wrapper::after {
+        left: 31px;
+    }
+
+    /* Full-width containers */
+    .work-timeline-box {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+
+    /* Make sure that all arrows are pointing leftwards */
+    .work-timeline-box::before {
+        left: 60px;
+        border: medium solid white;
+        border-width: 10px 10px 10px 0;
+        border-color: transparent white transparent transparent;
+    }
+
+    /* Make sure all circles are at the same spot */
+    .work-timeline-box.left::after,
+    .work-timeline-box.right::after {
+        left: 24px;
+    }
+
+    /* Make all right containers behave like the left ones */
+    .work-timeline-box.right {
+        left: 0%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .home-heading {
+        font-size: 34px;
+        width: 90%;
+    }
+
+    .home-inner p {
+        font-size: 17px;
+    }
+
+    .coverage-map-wrapper img {
+        margin-top: -45%;
+        margin-bottom: -15%;
+    }
+
+    .counter-icon {
+        width: 40px;
+        height: 40px;
+        padding: 7.5px;
+    }
+
+    .counter-icon img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .coverage-map-wrapper .map-text {
+        padding: 8px 15px;
+        font-size: 17px;
+    }
+
+    .counter-box .title {
+        font-size: 16px;
+    }
+
+    .counter-box .counter {
+        font-size: 21px;
+    }
+
+    .counter-box .value-text {
+        font-size: 14px;
+    }
+
+    .service-card-infosec {
+        display: block;
+    }
+
+    .service-card:hover .service-card-front {
+        display: block;
+    }
+
+    .service-card-front,
+    .service-card-infosec,
+    .service-desc-card {
+        position: relative;
+        height: 300px;
+    }
+
+    .review-left-side {
+        padding-top: 25px;
+        padding-bottom: 25px;
+        justify-content: center;
+    }
+
+    .comment-section a {
+        padding-bottom: 20px;
+    }
+
+    .contact-form-side {
+        width: 100%;
+    }
+
+    .contact-right-side {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .contact-right-side>div {
+        width: 50%;
+    }
+
+    .trems-section {
+        margin: 0 auto;
+        padding-bottom: 10px;
+    }
+
+    .copyright-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /*----About-----*/
+    .about-home-heading {
+        padding: 0 20px;
+        font-size: 30px;
+    }
+
+    .founder-cover img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .founder-cover .name {
+        font-size: 17px;
+    }
+
+    .founder-cover .designation {
+        font-size: 13px;
+    }
+
+    .how-work-timeline .title {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar {
+        padding: 20px 0 15px 0;
+    }
+
+    .navbar-brand img {
+        width: 135px;
+    }
+
+    .home-heading {
+        font-size: 23px;
+        width: 95%;
+    }
+
+    .home-inner {
+        padding-top: 140px;
+        padding-bottom: 60px;
+    }
+
+    .home-inner p {
+        font-size: 15px;
+    }
+
+    .home-btn-section a {
+        width: 200px;
+        padding: 13px 0;
+        font-size: 13px;
+    }
+
+    .home-btn-section a:nth-child(2) {
+        padding: 11px 0;
+        margin-top: 10px;
+    }
+
+    .del-item-title-card h1 {
+        font-size: 21px;
+        margin-top: 14px;
+    }
+
+    .dl-card-btn {
+        font-size: 14px;
+    }
+
+    .counter-card {
+        display: block !important;
+    }
+
+    .counter-icon {
+        margin: 0 auto 7px auto;
+    }
+
+    .counter-box p.value {
+        margin-bottom: 5px;
+    }
+
+    .service-card-front,
+    .service-card-infosec,
+    .service-desc-card {
+        height: unset;
+        padding: 30px 0;
+    }
+
+    .service-card-infosec h3 {
+        font-size: 20px;
+        padding-bottom: 6px;
+    }
+
+    .service-card-infosec p {
+        font-size: 13px;
+        padding-bottom: 7px;
+    }
+
+    .service-card-infosec a {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .service-desc-wrapper {
+        padding: 10px 15px;
+    }
+
+    .service-desc-wrapper h3 {
+        font-size: 23px;
+    }
+
+    .service-desc-wrapper img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .service-desc-wrapper .service-text .heading {
+        font-size: 16px;
+    }
+
+    .review-left-side-text h1 {
+        font-size: 25px;
+    }
+
+    .reviews {
+        padding: 30px 0;
+    }
+
+    .like-icon {
+        font-size: 45px;
+    }
+
+    .review-left-side-text a.first-btn {
+        font-size: 12px;
+    }
+
+    .review-left-side-text a.second-btn {
+        font-size: 12px;
+    }
+
+    .Star-outer span {
+        font-size: 40px;
+    }
+
+    .review-left-side {
+        display: block !important;
+        text-align: center;
+    }
+
+    .review-left-side-text {
+        margin-right: 0;
+    }
+
+    .recent>img {
+        width: 65px;
+    }
+
+    .section-title {
+        font-size: 22px;
+        padding-bottom: 30px;
+    }
+
+    .contact-form-title {
+        font-size: 23px;
+    }
+
+    .contact-form-side input,
+    .contact-form-side textarea {
+        width: 90%;
+    }
+
+    .contact-send-btn {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    .contact-right-side>div {
+        width: 100%;
+    }
+
+    .contact-right-title {
+        font-size: 18px;
+    }
+
+    .contact-right-side p {
+        font-size: 13px;
+    }
+
+    .footer-title {
+        font-size: 22px;
+    }
+
+    footer .underline {
+        width: 100px;
+        height: 2px;
+    }
+
+    .footer-last-section {
+        font-size: 12px;
+    }
+
+    /*--------Item Page------*/
+    .item-nav-top .site-nav-collapse {
+        display: none;
+    }
+
+    .item-nav-top {
+        margin: 0 auto;
+        display: block;
+    }
+
+    .item-page-section-title {
+        font-size: 22px;
+    }
+
+    .item-page-section {
+        padding-top: 110px;
+    }
+
+    .item-page-card label.item-quantity-btn {
+        padding: 8px 0;
+        font-size: 14px;
+    }
+
+    .dimension-form>div {
+        width: 48%;
+        margin: 0 1%;
+        margin-bottom: 12px !important;
+    }
+
+    .item-page-submit-btn {
+        width: 140px;
+        padding: 8px 0;
+        font-size: 14px;
+        margin-top: 15px;
+    }
+
+    /*----About-----*/
+    .about-home-heading {
+        padding: 0 20px;
+        font-size: 22px;
+    }
+
+    .founder-cover img {
+        width: 60px;
+        height: 60px;
+        margin-left: 10px;
+    }
+
+    .founder-cover .name {
+        font-size: 16px;
+    }
+
+    .founder-cover .designation {
+        font-size: 12px;
+    }
+
+    .about-timeline-img {
+        margin-right: 10px;
+        width: 50px;
+        height: 50px;
+        padding: 10px;
+    }
+
+    .about-timeline-img img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .about-timeline-section h3 {
+        font-size: 18px;
+    }
+
+    .about-timeline-section p {
+        font-size: 12px;
+    }
+
+    .about-before-timel-dot {
+        top: -10px;
+        left: 38px;
+    }
+
+    .about-after-timel-dot {
+        top: 90px;
+        left: 38px;
+    }
+
+    .stuf-title {
+        font-size: 20px;
+    }
+
+    .stuf-desc {
+        font-size: 13px;
+    }
+
+    .stuf-box img {
+        width: 70px;
+        height: 70px;
+        margin-right: 15px;
+    }
+
+    .stuf-name {
+        font-size: 16px;
+    }
+
+    .stuf-designation {
+        font-size: 13px;
+    }
+
+    .age-exprience {
+        font-size: 13px;
+    }
+
+    .work-timeline-box {
+        padding-left: 50px;
+    }
+
+    .how-work-timeline .title {
+        font-size: 21px;
+        margin-bottom: 10px;
+    }
+
+    .work-timeline-box.right h3 {
+        font-size: 17px;
+    }
+
+    .work-timeline-box.right h3.timeline-index {
+        width: 30px;
+        height: 30px;
+        font-size: 17px;
+    }
+
+    /*-----------Quote---------*/
+    .quote-card,
+    .book-details-card {
+        padding: 20px 15px;
+    }
+
+    .quote-card-desc h3 {
+        font-size: 20px;
+    }
+
+
+    .quote-card-desc p {
+        font-size: 13px;
+    }
+
+    .quote-card-desc p span {
+        font-size: 16px;
+    }
+
+    .quote-card-price .title {
+        font-size: 21px;
+    }
+
+    .quote-card-price .value {
+        font-size: 24px;
+    }
+
+    .quote-book-btn {
+        font-size: 15px;
+        padding: 10px 0;
+        margin: 20px auto 0 auto;
+    }
+
+    /*---------Book details--------*/
+    .book-left-form img,
+    .book-right-form img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .book-left-form h3, .book-right-form h3 {
+        font-size: 18px;
+    }
+
+    .book-details-end-sec h3 {
+        font-size: 18px;
+    }
+
+    .book-details-end-sec a {
+        font-size: 14px;
+        max-width: 150px;
+        padding: 10px 0;
+        margin: 0 5% 0 auto;
+    }
+}
